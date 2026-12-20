@@ -4,7 +4,7 @@
     "title": "Starter Launch",
     "mood": "Upbeat",
     "bpm": 120,
-    "file": "/audio/01-starter.mp3",
+    "file": "audio/01-starter.mp3",
     "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
     "license": "CC0-1.0"
   },
@@ -13,7 +13,7 @@
     "title": "Technologist",
     "mood": "Tech",
     "bpm": 124,
-    "file": "/audio/02-technologist.mp3",
+    "file": "audio/02-technologist.mp3",
     "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
     "license": "CC0-1.0"
   },
@@ -22,7 +22,7 @@
     "title": "Fresh Newness",
     "mood": "Upbeat",
     "bpm": 118,
-    "file": "/audio/03-newness.mp3",
+    "file": "audio/03-newness.mp3",
     "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
     "license": "CC0-1.0"
   },
@@ -31,7 +31,7 @@
     "title": "Happy Life",
     "mood": "Bright",
     "bpm": 116,
-    "file": "/audio/04-happy-life.mp3",
+    "file": "audio/04-happy-life.mp3",
     "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
     "license": "CC0-1.0"
   },
@@ -40,7 +40,7 @@
     "title": "Bubbles Pop",
     "mood": "Playful",
     "bpm": 114,
-    "file": "/audio/05-bubbles.mp3",
+    "file": "audio/05-bubbles.mp3",
     "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
     "license": "CC0-1.0"
   },
@@ -49,7 +49,7 @@
     "title": "Commercial Ad",
     "mood": "Corporate",
     "bpm": 122,
-    "file": "/audio/06-commercial.mp3",
+    "file": "audio/06-commercial.mp3",
     "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
     "license": "CC0-1.0"
   },
@@ -58,7 +58,7 @@
     "title": "Clean Planning",
     "mood": "Corporate",
     "bpm": 110,
-    "file": "/audio/07-planning.mp3",
+    "file": "audio/07-planning.mp3",
     "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
     "license": "CC0-1.0"
   },
@@ -67,7 +67,7 @@
     "title": "My Inventions",
     "mood": "Tech",
     "bpm": 120,
-    "file": "/audio/08-inventions.mp3",
+    "file": "audio/08-inventions.mp3",
     "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
     "license": "CC0-1.0"
   },
@@ -76,7 +76,7 @@
     "title": "Cinemato Reveal",
     "mood": "Cinematic",
     "bpm": 100,
-    "file": "/audio/09-cinemato.mp3",
+    "file": "audio/09-cinemato.mp3",
     "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
     "license": "CC0-1.0"
   },
@@ -85,7 +85,7 @@
     "title": "Party Energy",
     "mood": "Energetic",
     "bpm": 128,
-    "file": "/audio/10-party-time.mp3",
+    "file": "audio/10-party-time.mp3",
     "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
     "license": "CC0-1.0"
   },
@@ -94,7 +94,7 @@
     "title": "Sports Spirit",
     "mood": "Energetic",
     "bpm": 130,
-    "file": "/audio/11-sports-spirit.mp3",
+    "file": "audio/11-sports-spirit.mp3",
     "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
     "license": "CC0-1.0"
   },
@@ -103,7 +103,7 @@
     "title": "Slow Down Chill",
     "mood": "Chill",
     "bpm": 88,
-    "file": "/audio/12-slow-down.mp3",
+    "file": "audio/12-slow-down.mp3",
     "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
     "license": "CC0-1.0"
   },
@@ -112,7 +112,7 @@
     "title": "Synth Beeper",
     "mood": "Tech",
     "bpm": 122,
-    "file": "/audio/13-beeper.mp3",
+    "file": "audio/13-beeper.mp3",
     "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
     "license": "CC0-1.0"
   },
@@ -121,7 +121,7 @@
     "title": "Bass Drop",
     "mood": "Energetic",
     "bpm": 140,
-    "file": "/audio/14-dubstepper.mp3",
+    "file": "audio/14-dubstepper.mp3",
     "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
     "license": "CC0-1.0"
   },
@@ -130,7 +130,7 @@
     "title": "Sudden Tour",
     "mood": "Bright",
     "bpm": 118,
-    "file": "/audio/15-sudden-tour.mp3",
+    "file": "audio/15-sudden-tour.mp3",
     "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
     "license": "CC0-1.0"
   },
@@ -139,7 +139,7 @@
     "title": "Creator Show",
     "mood": "Upbeat",
     "bpm": 120,
-    "file": "/audio/16-our-show.mp3",
+    "file": "audio/16-our-show.mp3",
     "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
     "license": "CC0-1.0"
   },
@@ -148,7 +148,7 @@
     "title": "Modern Groove",
     "mood": "Chill",
     "bpm": 105,
-    "file": "/audio/17-right-after.mp3",
+    "file": "audio/17-right-after.mp3",
     "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
     "license": "CC0-1.0"
   },
@@ -157,7 +157,7 @@
     "title": "Mellow Guitar Beat",
     "mood": "Chill",
     "bpm": 92,
-    "file": "/audio/18-mellow-guitar.mp3",
+    "file": "audio/18-mellow-guitar.mp3",
     "sourceRepo": "SoundSafari/CC0-1.0-Music",
     "license": "CC0-1.0"
   },
@@ -166,7 +166,7 @@
     "title": "Green Sky Ambient",
     "mood": "Ambient",
     "bpm": 95,
-    "file": "/audio/19-green-sky.mp3",
+    "file": "audio/19-green-sky.mp3",
     "sourceRepo": "SoundSafari/CC0-1.0-Music",
     "license": "CC0-1.0"
   },
@@ -175,7 +175,7 @@
     "title": "Adding the Sun",
     "mood": "Bright",
     "bpm": 112,
-    "file": "/audio/20-adding-sun.mp3",
+    "file": "audio/20-adding-sun.mp3",
     "sourceRepo": "SoundSafari/CC0-1.0-Music",
     "license": "CC0-1.0"
   },
@@ -183,7 +183,7 @@
     "id": "scifi",
     "title": "Science Fiction",
     "mood": "Tech",
-    "file": "/audio/scifi.mp3",
+    "file": "audio/scifi.mp3",
     "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
     "license": "CC0-1.0",
     "source": "https://github.com/effacestudios/Royalty-Free-Music-Pack",
@@ -194,11 +194,99 @@
     "id": "champion",
     "title": "The Champion",
     "mood": "Energetic",
-    "file": "/audio/champion.mp3",
+    "file": "audio/champion.mp3",
     "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
     "license": "CC0-1.0",
     "source": "https://github.com/effacestudios/Royalty-Free-Music-Pack",
     "original": "The Champion.mp3",
     "edit": "First 32 seconds with fades"
+  },
+  {
+    "id": "gamer",
+    "title": "Gamer Guy",
+    "mood": "Playful",
+    "file": "audio/gamer.mp3",
+    "license": "CC0-1.0",
+    "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
+    "source": "https://github.com/effacestudios/Royalty-Free-Music-Pack/blob/master/Gamer%20Guy.mp3",
+    "original": "Gamer Guy.mp3",
+    "edit": "8\u201340s, loudness normalized and faded"
+  },
+  {
+    "id": "fury",
+    "title": "Fury",
+    "mood": "Energetic",
+    "file": "audio/fury.mp3",
+    "license": "CC0-1.0",
+    "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
+    "source": "https://github.com/effacestudios/Royalty-Free-Music-Pack/blob/master/Fury.mp3",
+    "original": "Fury.mp3",
+    "edit": "8\u201340s, loudness normalized and faded"
+  },
+  {
+    "id": "illusionist",
+    "title": "Illusionist",
+    "mood": "Cinematic",
+    "file": "audio/illusionist.mp3",
+    "license": "CC0-1.0",
+    "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
+    "source": "https://github.com/effacestudios/Royalty-Free-Music-Pack/blob/master/Illusionist.mp3",
+    "original": "Illusionist.mp3",
+    "edit": "8\u201340s, loudness normalized and faded"
+  },
+  {
+    "id": "biography",
+    "title": "Biography",
+    "mood": "Cinematic",
+    "file": "audio/biography.mp3",
+    "license": "CC0-1.0",
+    "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
+    "source": "https://github.com/effacestudios/Royalty-Free-Music-Pack/blob/master/biography.mp3",
+    "original": "biography.mp3",
+    "edit": "8\u201340s, loudness normalized and faded"
+  },
+  {
+    "id": "breaker",
+    "title": "Breaker",
+    "mood": "Energetic",
+    "file": "audio/breaker.mp3",
+    "license": "CC0-1.0",
+    "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
+    "source": "https://github.com/effacestudios/Royalty-Free-Music-Pack/blob/master/breaker.mp3",
+    "original": "breaker.mp3",
+    "edit": "8\u201340s, loudness normalized and faded"
+  },
+  {
+    "id": "recipe",
+    "title": "Recipe",
+    "mood": "Bright",
+    "file": "audio/recipe.mp3",
+    "license": "CC0-1.0",
+    "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
+    "source": "https://github.com/effacestudios/Royalty-Free-Music-Pack/blob/master/recipe.mp3",
+    "original": "recipe.mp3",
+    "edit": "8\u201340s, loudness normalized and faded"
+  },
+  {
+    "id": "outsider",
+    "title": "Outsider",
+    "mood": "Cinematic",
+    "file": "audio/outsider.mp3",
+    "license": "CC0-1.0",
+    "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
+    "source": "https://github.com/effacestudios/Royalty-Free-Music-Pack/blob/master/Outsider.mp3",
+    "original": "Outsider.mp3",
+    "edit": "8\u201340s, loudness normalized and faded"
+  },
+  {
+    "id": "player",
+    "title": "Player",
+    "mood": "Upbeat",
+    "file": "audio/player.mp3",
+    "license": "CC0-1.0",
+    "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
+    "source": "https://github.com/effacestudios/Royalty-Free-Music-Pack/blob/master/player.mp3",
+    "original": "player.mp3",
+    "edit": "8\u201340s, loudness normalized and faded"
   }
 ]
