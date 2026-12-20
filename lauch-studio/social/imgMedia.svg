@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="media">
+<path id="Vector" d="M22 15V9C22 4 20 2 15 2H9C4 2 2 4 2 9V15C2 20 4 22 9 22H15C20 22 22 20 22 15Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path id="Subtract" d="M21.8997 7.22601H2.10032C2.03274 7.76963 2 8.36026 2 9V15C2 20 4 22 9 22H15C20 22 22 20 22 15V9C22 8.36026 21.9673 7.76963 21.8997 7.22601ZM15.4268 15.1271C16.1404 14.7526 16.1404 13.7308 15.4268 13.3563L10.3285 10.6804C9.66264 10.3309 8.86377 10.8138 8.86377 11.5658L8.86377 16.9176C8.86377 17.6696 9.66264 18.1525 10.3285 17.803L15.4268 15.1271Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+<path id="Vector_2" d="M2.52 7.11H21.48" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path id="Vector_3" d="M7 2.5L10 7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path id="Vector_4" d="M13 2L16 7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<g id="Vector_5" opacity="0">
+</g>
+</g>
+</svg>
