@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1500" viewBox="0 0 1200 750" font-family="Helvetica Neue,Arial" fill="white">
+<defs>
+<linearGradient id="sky" x2=".25" y2="1"><stop stop-color="#030718"/><stop offset=".45" stop-color="#162c72"/><stop offset=".7" stop-color="#628cf9"/><stop offset=".89" stop-color="#e6edff"/><stop offset="1" stop-color="#afbfe2"/></linearGradient>
+<linearGradient id="line"><stop stop-color="#04072d" stop-opacity=".68"/><stop offset=".65" stop-color="#6e96db" stop-opacity="0"/><stop offset="1" stop-color="#e2faff" stop-opacity=".72"/></linearGradient>
+<pattern id="fins" width="46" height="750" patternUnits="userSpaceOnUse"><path fill="url(#line)" d="M0 0H46V750H0Z"/></pattern>
+</defs>
+<rect width="1200" height="750" fill="url(#sky)"/>
+<path d="M-50 740Q360 720 650 424T1300 170V760H-50Z" fill="#001953" opacity=".73"/>
+<path d="M-50 725Q600 850 850 470T1300 345V760H-50Z" fill="#030b20"/>
+<rect width="1200" height="750" fill="url(#fins)"/>
+<text x="54" y="78" font-size="26">Form®</text><text x="1140" y="78" text-anchor="end" font-size="19">Selected work　　　Index　　　Info</text>
+<text x="45" y="340" font-size="218" letter-spacing="-16">Phase</text>
+<text x="54" y="701" font-size="22">01 / 06　　　　　Light studies</text><text x="1130" y="701" text-anchor="end" font-size="34">↗</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="2340" viewBox="0 0 360 780" fill="white" font-family="Helvetica Neue,Arial">
+<defs>
+<radialGradient id="ink" cx=".8" cy=".35" r=".7"><stop stop-color="#464554"/><stop offset="1" stop-color="#09090d"/></radialGradient>
+<linearGradient id="rim" x1="0" y1="0" x2="1" y2=".6"><stop stop-color="#14151b"/><stop offset=".54" stop-color="#e4e6fe"/><stop offset=".7" stop-color="#4e5265"/><stop offset="1" stop-color="#09090d"/></linearGradient>
+<g id="arc"><ellipse rx="212" ry="90" fill="url(#ink)" stroke="url(#rim)" stroke-width="1.8"/></g>
+</defs>
+<rect width="360" height="780" fill="#08080b"/>
+<g transform="translate(186 235) rotate(-36)">
+<use href="#arc" y="94"/><use href="#arc" y="71"/><use href="#arc" y="50"/><use href="#arc" y="31"/><use href="#arc" y="14"/><use href="#arc"/>
+</g>
+<text x="23" y="76" font-size="14">Form®</text><path d="M314 66h22m-22 6h22" stroke="white"/>
+<text x="23" y="524" font-size="13" letter-spacing="2">SOUND SERIES　01</text>
+<text x="20" y="589" font-size="61" letter-spacing="-4">Nocturne</text>
+<text x="24" y="624" font-size="17" fill="#adaeb5">A study in resonance</text>
+<circle cx="44" cy="696" r="22"/><path d="M40 688v16l12-8Z" fill="#09090d"/>
+<path d="M85 696H329" stroke="#555"/><path d="M85 696h59" stroke="white" stroke-width="2"/>
+</svg>
