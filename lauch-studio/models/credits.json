@@ -1,0 +1,138 @@
+[
+  {
+    "deviceId": "iphone-18-pro-max",
+    "model": "iPhone 18 Pro Max",
+    "file": "/models/iphone_18_pro_max.glb",
+    "author": "Ranguel",
+    "authorUrl": "https://sketchfab.com/Ranguel",
+    "sourceUrl": "https://sketchfab.com/3d-models/iphone-18-pro-max-00c7189b1cb84cc79dc4d919400f3f03",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "saasApproved": true
+  },
+  {
+    "deviceId": "iphone-air",
+    "model": "iPhone Air",
+    "file": "/models/iphone_air.glb",
+    "author": "rtql8d",
+    "authorUrl": "https://sketchfab.com/rtql8d",
+    "sourceUrl": "https://sketchfab.com/3d-models/iphone-air-66dd43c1660d430593a31652bd265531",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "saasApproved": true
+  },
+  {
+    "deviceId": "iphone-16-pro-max",
+    "model": "iPhone 16 Pro Max",
+    "file": "/models/iphone_16_pro_max.glb",
+    "author": "MajdyModels",
+    "authorUrl": "https://sketchfab.com/MG990",
+    "sourceUrl": "https://sketchfab.com/3d-models/iphone-16-pro-max-4b2390b8e47c488f9e4bcbf2db2d5f49",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "saasApproved": true
+  },
+  {
+    "deviceId": "ipad-pro-13",
+    "model": "iPad Pro 13\" M2",
+    "file": "/models/ipad_pro_m2.glb",
+    "author": "Tycho Magnetic Anomoly",
+    "authorUrl": "https://sketchfab.com/CitrixStorm2222",
+    "sourceUrl": "https://sketchfab.com/3d-models/ipad-pro-space-gray-with-m2-chipset-free-21c56d904b8e4fd6be65e69f401cb8dc",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "saasApproved": true
+  },
+  {
+    "deviceId": "ipad-mini-6",
+    "model": "iPad Mini 6",
+    "file": "/models/ipad_mini_6.glb",
+    "author": "DatSketch",
+    "authorUrl": "https://sketchfab.com/DatSketch",
+    "sourceUrl": "https://sketchfab.com/3d-models/ipad-mini-6-2021-e08d47b96ef5493a985f7915d75c0888",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "saasApproved": true
+  },
+  {
+    "deviceId": "macbook-pro-16",
+    "model": "MacBook Pro M3 16\"",
+    "file": "/models/macbook_pro_m3_16.glb",
+    "author": "jackbaeten",
+    "authorUrl": "https://sketchfab.com/jackbaeten",
+    "sourceUrl": "https://sketchfab.com/3d-models/macbook-pro-m3-16-inch-2024-8e34fc2b303144f78490007d91ff57c4",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "saasApproved": true
+  },
+  {
+    "deviceId": "imac-24",
+    "model": "iMac 24\" M1",
+    "file": "/models/imac_2021.glb",
+    "author": "DatSketch",
+    "authorUrl": "https://sketchfab.com/DatSketch",
+    "sourceUrl": "https://sketchfab.com/3d-models/imac-2021-b039d76d09c445c4902267ef657ee405",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "saasApproved": true
+  },
+  {
+    "deviceId": "iphone-16",
+    "model": "iPhone 16 (Local Test Only)",
+    "file": "/models/iphone_16_local_test.glb",
+    "author": "Wes",
+    "authorUrl": "https://sketchfab.com/wimell",
+    "sourceUrl": "https://sketchfab.com/3d-models/iphone-16-free-d58591e88a824dfd8cef0af616273b02",
+    "license": "SKETCHFAB Standard",
+    "licenseUrl": "https://sketchfab.com/licenses",
+    "saasApproved": false,
+    "warning": "LOCAL TEST ONLY — remove before public SaaS deployment."
+  },
+  {
+    "deviceId": "samsung-s23-ultra",
+    "model": "Samsung Galaxy S23 Ultra",
+    "file": "/models/samsung_s23_ultra.glb",
+    "author": "Imagigoo",
+    "authorUrl": "https://sketchfab.com/Imagigoo",
+    "sourceUrl": "https://sketchfab.com/3d-models/samsung-s23-ultra-free-f559464bf0f8453d95a0cd273de3ff0b",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "saasApproved": true
+  },
+  {
+    "deviceId": "iphone-duo-fold-2026",
+    "model": "iPhone Duo Fold 2026 (Local Test Only)",
+    "file": "/models/iphone_duo_fold_2026.glb",
+    "author": "extraakash",
+    "authorUrl": "https://sketchfab.com/AakashMansukhani",
+    "sourceUrl": "https://sketchfab.com/3d-models/apple-iphone-duo-fold-star-white-2026-animated-240492141edd4594ae13082a7fcbbb29",
+    "license": "SKETCHFAB Standard",
+    "licenseUrl": "https://sketchfab.com/licenses",
+    "saasApproved": false,
+    "warning": "SKETCHFAB Standard — obtain commercial license before public SaaS launch."
+  },
+  {
+    "deviceId": "samsung-s22-ultra",
+    "model": "Samsung Galaxy S22 Ultra (NC Test Only)",
+    "file": "/models/samsung_s22_ultra.glb",
+    "author": "DatSketch",
+    "authorUrl": "https://sketchfab.com/DatSketch",
+    "sourceUrl": "https://sketchfab.com/3d-models/samsung-galaxy-s22-ultra-a95eec5181a24bcd8a8452df50b29f3a",
+    "license": "CC-BY-NC-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "saasApproved": false,
+    "warning": "Non-Commercial license — remove before public commercial SaaS launch."
+  },
+  {
+    "deviceId": "samsung-z-fold-7",
+    "model": "Samsung Galaxy Z Fold 7 (NC Test Only)",
+    "file": "/models/samsung_z_fold_7.glb",
+    "author": "zhe_kan",
+    "authorUrl": "https://sketchfab.com/zhe_kan",
+    "sourceUrl": "https://sketchfab.com/3d-models/samsung-galaxy-z-fold-7-3ed34c07bd254af4a43ed39017508f05",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "saasApproved": false,
+    "warning": "Non-Commercial ShareAlike license — remove before public commercial SaaS launch."
+  }
+]

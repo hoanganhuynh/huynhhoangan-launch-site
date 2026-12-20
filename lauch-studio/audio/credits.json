@@ -1,0 +1,204 @@
+[
+  {
+    "id": "starter",
+    "title": "Starter Launch",
+    "mood": "Upbeat",
+    "bpm": 120,
+    "file": "/audio/01-starter.mp3",
+    "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "technologist",
+    "title": "Technologist",
+    "mood": "Tech",
+    "bpm": 124,
+    "file": "/audio/02-technologist.mp3",
+    "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "newness",
+    "title": "Fresh Newness",
+    "mood": "Upbeat",
+    "bpm": 118,
+    "file": "/audio/03-newness.mp3",
+    "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "happy-life",
+    "title": "Happy Life",
+    "mood": "Bright",
+    "bpm": 116,
+    "file": "/audio/04-happy-life.mp3",
+    "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "bubbles",
+    "title": "Bubbles Pop",
+    "mood": "Playful",
+    "bpm": 114,
+    "file": "/audio/05-bubbles.mp3",
+    "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "commercial",
+    "title": "Commercial Ad",
+    "mood": "Corporate",
+    "bpm": 122,
+    "file": "/audio/06-commercial.mp3",
+    "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "planning",
+    "title": "Clean Planning",
+    "mood": "Corporate",
+    "bpm": 110,
+    "file": "/audio/07-planning.mp3",
+    "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "inventions",
+    "title": "My Inventions",
+    "mood": "Tech",
+    "bpm": 120,
+    "file": "/audio/08-inventions.mp3",
+    "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "cinemato",
+    "title": "Cinemato Reveal",
+    "mood": "Cinematic",
+    "bpm": 100,
+    "file": "/audio/09-cinemato.mp3",
+    "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "party-time",
+    "title": "Party Energy",
+    "mood": "Energetic",
+    "bpm": 128,
+    "file": "/audio/10-party-time.mp3",
+    "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "sports-spirit",
+    "title": "Sports Spirit",
+    "mood": "Energetic",
+    "bpm": 130,
+    "file": "/audio/11-sports-spirit.mp3",
+    "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "slow-down",
+    "title": "Slow Down Chill",
+    "mood": "Chill",
+    "bpm": 88,
+    "file": "/audio/12-slow-down.mp3",
+    "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "beeper",
+    "title": "Synth Beeper",
+    "mood": "Tech",
+    "bpm": 122,
+    "file": "/audio/13-beeper.mp3",
+    "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "dubstepper",
+    "title": "Bass Drop",
+    "mood": "Energetic",
+    "bpm": 140,
+    "file": "/audio/14-dubstepper.mp3",
+    "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "sudden-tour",
+    "title": "Sudden Tour",
+    "mood": "Bright",
+    "bpm": 118,
+    "file": "/audio/15-sudden-tour.mp3",
+    "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "our-show",
+    "title": "Creator Show",
+    "mood": "Upbeat",
+    "bpm": 120,
+    "file": "/audio/16-our-show.mp3",
+    "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "right-after",
+    "title": "Modern Groove",
+    "mood": "Chill",
+    "bpm": 105,
+    "file": "/audio/17-right-after.mp3",
+    "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "mellow-guitar",
+    "title": "Mellow Guitar Beat",
+    "mood": "Chill",
+    "bpm": 92,
+    "file": "/audio/18-mellow-guitar.mp3",
+    "sourceRepo": "SoundSafari/CC0-1.0-Music",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "green-sky",
+    "title": "Green Sky Ambient",
+    "mood": "Ambient",
+    "bpm": 95,
+    "file": "/audio/19-green-sky.mp3",
+    "sourceRepo": "SoundSafari/CC0-1.0-Music",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "adding-sun",
+    "title": "Adding the Sun",
+    "mood": "Bright",
+    "bpm": 112,
+    "file": "/audio/20-adding-sun.mp3",
+    "sourceRepo": "SoundSafari/CC0-1.0-Music",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "scifi",
+    "title": "Science Fiction",
+    "mood": "Tech",
+    "file": "/audio/scifi.mp3",
+    "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
+    "license": "CC0-1.0",
+    "source": "https://github.com/effacestudios/Royalty-Free-Music-Pack",
+    "original": "Science Fiction.mp3",
+    "edit": "First 32 seconds with fades"
+  },
+  {
+    "id": "champion",
+    "title": "The Champion",
+    "mood": "Energetic",
+    "file": "/audio/champion.mp3",
+    "sourceRepo": "effacestudios/Royalty-Free-Music-Pack",
+    "license": "CC0-1.0",
+    "source": "https://github.com/effacestudios/Royalty-Free-Music-Pack",
+    "original": "The Champion.mp3",
+    "edit": "First 32 seconds with fades"
+  }
+]

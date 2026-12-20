@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1500" viewBox="0 0 1200 750" font-family="Helvetica Neue,Arial" fill="white">
+<defs><linearGradient id="sky" x2="0.1" y2="1"><stop stop-color="#ffcb93"/><stop offset=".33" stop-color="#ff6200"/><stop offset=".76" stop-color="#35190f"/><stop offset="1" stop-color="#141012"/></linearGradient></defs>
+<rect width="1200" height="750" fill="url(#sky)"/><text x="62" y="73" font-weight="700" font-size="29">Forma®</text><text x="920" y="73" font-size="19">Work　　 About　　 Contact</text>
+<g text-anchor="middle" font-size="106" letter-spacing="-6"><text x="600" y="355">Ideas take</text><text x="600" y="455" font-family="Georgia" font-style="italic">shape.</text></g>
+<text x="62" y="691" font-size="18">Independent design practice</text><text x="982" y="691" font-size="18">Selected work　↗</text></svg>
